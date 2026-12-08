@@ -1,0 +1,114 @@
+apiVersion: gh-infra/v1
+kind: FileSet
+metadata:
+  owner: asdf-community
+  name: codeowners
+spec:
+  via: push
+  files:
+    - path: .github/CODEOWNERS
+      content: |
+        * @<% .Repo.Owner %>/<% .Vars.team %>
+      vars:
+        team: "<% .Repo.Name %>"
+  repositories:
+    - name: ".github"
+      overrides:
+        - path: .github/CODEOWNERS
+          vars:
+            team: asdf-core
+    - name: infrastructure
+      overrides:
+        - path: .github/CODEOWNERS
+          vars:
+            team: asdf-infrastructure
+    - asdf-alp
+    - asdf-alpine
+    - asdf-aocc
+    - asdf-aria2
+    - asdf-arkade
+    - asdf-bitwarden-secrets-manager
+    - asdf-ccache
+    - asdf-chezscheme
+    - asdf-cloak-swift
+    - asdf-clojure
+    - asdf-cmake
+    - asdf-cmctl
+    - asdf-codon
+    - asdf-crystal
+    - asdf-cue
+    - asdf-dapr-cli
+    - asdf-dasel
+    - asdf-deno
+    - asdf-direnv
+    - asdf-dotty
+    - asdf-dprint
+    - asdf-duckdb
+    - asdf-elm
+    - asdf-esy
+    - asdf-flutter
+    - asdf-fstar
+    - asdf-getenvoy
+    - asdf-gleam
+    - asdf-golang
+    - asdf-graalvm
+    - asdf-grpcurl
+    - asdf-hashicorp
+    - asdf-haskell
+    - asdf-haxe
+    - asdf-helmsman
+    - asdf-hishtory
+    - asdf-idris
+    - asdf-idris2
+    - asdf-intlc
+    - asdf-jetbrains
+    - asdf-kotlin
+    - asdf-kpack-cli
+    - asdf-kiota
+    - asdf-krelay
+    - asdf-ktlint
+    - asdf-kubectl
+    - asdf-lean
+    - asdf-lfe
+    - asdf-link
+    - asdf-meson
+    - asdf-mill
+    - asdf-mimirtool
+    - asdf-mlton
+    - asdf-moonrepo
+    - asdf-neko
+    - asdf-nim
+    - asdf-ninja
+    - asdf-ocaml
+    - asdf-odo
+    - asdf-opam
+    - asdf-pdm
+    - asdf-peco
+    - asdf-php
+    - asdf-please
+    - asdf-poetry
+    - asdf-plugin-manager
+    - asdf-promtool
+    - asdf-pomerium-cli
+    - asdf-python
+    - asdf-quarkus
+    - asdf-quarto
+    - asdf-r
+    - asdf-racket
+    - asdf-regal
+    - asdf-rlwrap
+    - asdf-rust
+    - asdf-scala
+    - asdf-scala-cli
+    - asdf-sml
+    - asdf-stratus-red-team
+    - asdf-svu
+    - asdf-swifthooks
+    - asdf-temporal
+    - asdf-tomcat
+    - asdf-tridentctl
+    - asdf-tuist
+    - asdf-tuist-cloud
+    - asdf-ubuntu
+    - asdf-uv
+    - asdf-zig
