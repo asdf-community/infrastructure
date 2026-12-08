@@ -1,0 +1,476 @@
+apiVersion: gh-infra/v1
+kind: RepositorySet
+metadata:
+  owner: asdf-community
+defaults:
+  spec:
+    visibility: public
+    features:
+      issues: true
+      projects: false
+      wiki: false
+      discussions: true
+    merge_strategy:
+      allow_merge_commit: true
+      allow_squash_merge: true
+      allow_rebase_merge: true
+      auto_delete_head_branches: true
+    security:
+      vulnerability_alerts: true
+repositories:
+  - name: ".github"
+    spec:
+      description: "asdf-community meta repository [maintainer=@smorimoto]"
+  - name: infrastructure
+    spec:
+      description: "Infrastructure configuration files [maintainer=@smorimoto]"
+  - name: asdf-alp
+    spec:
+      description: "alp plugin for the asdf version manager [maintainer=LOOKING FOR A MAINTAINER! SUBMIT A PULL REQUEST TO THE INFRASTRUCTURE REPOSITORY!]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-alpine
+    spec:
+      description: "Alpine Linux docker images of asdf tools [maintainer=@vic]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-aocc
+    spec:
+      description: "AMD Optimizing C/C++ Compiler plugin for the asdf version manager [maintainer=LOOKING FOR A MAINTAINER! SUBMIT A PULL REQUEST TO THE INFRASTRUCTURE REPOSITORY!]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-aria2
+    spec:
+      description: "aria2 plugin for the asdf version manager [maintainer=LOOKING FOR A MAINTAINER! SUBMIT A PULL REQUEST TO THE INFRASTRUCTURE REPOSITORY!]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-arkade
+    spec:
+      description: "arkade plugin for the asdf version manager [maintainer=@looztra]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-bitwarden-secrets-manager
+    spec:
+      description: "asdf-bitwarden-secrets-manager for the asdf version manager [maintainer=@FIAV1]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-ccache
+    spec:
+      description: "ccache plugin for the asdf version manager [maintainer=LOOKING FOR A MAINTAINER! SUBMIT A PULL REQUEST TO THE INFRASTRUCTURE REPOSITORY!]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-chezscheme
+    spec:
+      description: "Chez Scheme plugin for the asdf version manager [maintainer=@vic]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-cloak-swift
+    spec:
+      description: "Cloak Swift for the asdf version manager [maintainer=@lordcodes]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-clojure
+    spec:
+      description: "Clojure plugin for the asdf version manager [maintainer=@vic]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-cmake
+    spec:
+      description: "CMake plugin for the asdf version manager [maintainer=@amrox]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-cmctl
+    spec:
+      description: "cmctl plugin for the asdf version manager [maintainer=@superbrothers]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-codon
+    spec:
+      description: "Codon plugin for the asdf version manager [maintainer=@3w36zj6]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf, codon, python]
+  - name: asdf-crystal
+    spec:
+      description: "Crystal plugin for the asdf version manager [maintainer=@marciogm]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-cue
+    spec:
+      description: "CUE plugin for the asdf version manager [maintainer=@NeoHsu, @spencergilbert]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-dapr-cli
+    spec:
+      description: "Dapr CLI plugin for the asdf version manager [maintainer=@mindovermiles262]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-dasel
+    spec:
+      description: "Dasel plugin for asdf version manager [maintainer=@ghostsquad, @TomWright]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-deno
+    spec:
+      description: "Deno plugin for the asdf version manager [maintainer=LOOKING FOR A MAINTAINER! SUBMIT A PULL REQUEST TO THE INFRASTRUCTURE REPOSITORY!]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-direnv
+    spec:
+      description: "direnv plugin for the asdf version manager [maintainer=@jfly, @michi-zuri, @vic]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-dotty
+    spec:
+      description: "dotty (Scala 3) plugin for the asdf version manager [maintainer=@vic]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-dprint
+    spec:
+      description: "dprint plugin for the asdf version manager [maintainer=@SnO2WMaN]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-duckdb
+    spec:
+      description: "duckdb plugin for the asdf version manager [maintainer=@JesseStimpson]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-elm
+    spec:
+      description: "Elm plugin for the asdf version manager [maintainer=@brianvanburken]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-esy
+    spec:
+      description: "esy plugin for the asdf version manager [maintainer=LOOKING FOR A MAINTAINER! SUBMIT A PULL REQUEST TO THE INFRASTRUCTURE REPOSITORY!]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-flutter
+    spec:
+      description: "flutter plugin for the asdf version manager [maintainer=@ciccioska, @ken-ty, @oae, @ugurcoskn]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-fstar
+    spec:
+      description: "FStar plugin for the asdf version manager [maintainer=LOOKING FOR A MAINTAINER! SUBMIT A PULL REQUEST TO THE INFRASTRUCTURE REPOSITORY!]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-getenvoy
+    spec:
+      description: "GetEnvoy plugin for the asdf version manager [maintainer=@superbrothers]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-gleam
+    spec:
+      description: "Gleam plugin for the asdf version manager [maintainer=LOOKING FOR A MAINTAINER! SUBMIT A PULL REQUEST TO THE INFRASTRUCTURE REPOSITORY!]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-golang
+    spec:
+      description: "Go plugin for the asdf version manager [maintainer=@kennyp]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-graalvm
+    spec:
+      description: "GraalVM plugin for the asdf version manager [maintainer=LOOKING FOR A MAINTAINER! SUBMIT A PULL REQUEST TO THE INFRASTRUCTURE REPOSITORY!]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-grpcurl
+    spec:
+      description: "gRPCurl plugin for the asdf version manager [maintainer=@superbrothers]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-hashicorp
+    spec:
+      description: "HashiCorp plugin for the asdf version manager [maintainer=@DustinChaloupka, @nathantypanski, @radditude]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-haskell
+    spec:
+      description: "Haskell plugin for the asdf version manager [maintainer=LOOKING FOR A MAINTAINER! SUBMIT A PULL REQUEST TO THE INFRASTRUCTURE REPOSITORY!]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-haxe
+    spec:
+      description: "Haxe plugin for the asdf version manager [maintainer=LOOKING FOR A MAINTAINER! SUBMIT A PULL REQUEST TO THE INFRASTRUCTURE REPOSITORY!]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-helmsman
+    spec:
+      description: "Helmsman plugin for the asdf version manager [maintainer=@luisdavim]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-hishtory
+    spec:
+      description: "hiSHtory plugin for the asdf version manager [maintainer=@czchen]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-idris
+    spec:
+      description: "Idris plugin for the asdf version manager [maintainer=LOOKING FOR A MAINTAINER! SUBMIT A PULL REQUEST TO THE INFRASTRUCTURE REPOSITORY!]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-idris2
+    spec:
+      description: "Idris 2 plugin for the asdf version manager [maintainer=LOOKING FOR A MAINTAINER! SUBMIT A PULL REQUEST TO THE INFRASTRUCTURE REPOSITORY!]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-intlc
+    spec:
+      description: "intlc plugin for the asdf version manager [maintainer=@osdiab]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-jetbrains
+    spec:
+      description: "JetBrains products for the asdf version manager [maintainer=@mbutov]"
+      homepage: "https://github.com/asdf-community/asdf-jetbrains"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-kotlin
+    spec:
+      description: "Kotlin plugin for the asdf version manager [maintainer=@missingcharacter]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-kpack-cli
+    spec:
+      description: "Kpack CLI plugin for the asdf version manager [maintainer=@mindovermiles262]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-kiota
+    spec:
+      description: "kiota plugin for the asdf version manager [maintainer=@andreaTP]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-krelay
+    spec:
+      description: "krelay plugin for the asdf version manager [maintainer=@ilpianista, @vad]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-ktlint
+    spec:
+      description: "ktlint plugin for the asdf version manager [maintainer=@esensar]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-kubectl
+    spec:
+      description: "Kubectl plugin for the asdf version manager [maintainer=@DustinChaloupka]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-lean
+    spec:
+      description: "Lean plugin for the asdf version manager [maintainer=LOOKING FOR A MAINTAINER! SUBMIT A PULL REQUEST TO THE INFRASTRUCTURE REPOSITORY!]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-lfe
+    spec:
+      description: "LFE plugin for the asdf version manager [maintainer=LOOKING FOR A MAINTAINER! SUBMIT A PULL REQUEST TO THE INFRASTRUCTURE REPOSITORY!]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-link
+    spec:
+      description: "Use system tools with asdf version manager [maintainer=LOOKING FOR A MAINTAINER! SUBMIT A PULL REQUEST TO THE INFRASTRUCTURE REPOSITORY!]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-meson
+    spec:
+      description: "Meson plugin for the asdf version manager [maintainer=LOOKING FOR A MAINTAINER! SUBMIT A PULL REQUEST TO THE INFRASTRUCTURE REPOSITORY!]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-mill
+    spec:
+      description: "Mill plugin for the asdf version manager [maintainer=LOOKING FOR A MAINTAINER! SUBMIT A PULL REQUEST TO THE INFRASTRUCTURE REPOSITORY!]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-mimirtool
+    spec:
+      description: "mimirtool plugin for the asdf version manager [maintainer=@czchen]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-mlton
+    spec:
+      description: "MLton plugin for the asdf version manager [maintainer=LOOKING FOR A MAINTAINER! SUBMIT A PULL REQUEST TO THE INFRASTRUCTURE REPOSITORY!]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-moonrepo
+    spec:
+      description: "Moon plugin for the asdf version manager [maintainer=@ethanjdiamond]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-neko
+    spec:
+      description: "Neko plugin for the asdf version manager [maintainer=LOOKING FOR A MAINTAINER! SUBMIT A PULL REQUEST TO THE INFRASTRUCTURE REPOSITORY!]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-nim
+    spec:
+      description: "Nim plugin for the asdf version manager [maintainer=@elijahr]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-ninja
+    spec:
+      description: "Ninja plugin for the asdf version manager [maintainer=LOOKING FOR A MAINTAINER! SUBMIT A PULL REQUEST TO THE INFRASTRUCTURE REPOSITORY!]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-ocaml
+    spec:
+      description: "OCaml plugin for the asdf version manager [maintainer=LOOKING FOR A MAINTAINER! SUBMIT A PULL REQUEST TO THE INFRASTRUCTURE REPOSITORY!]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-odo
+    spec:
+      description: "asdf version manager plugin for odo, the developer-focused CLI for fast and iterative application development on Podman, Kubernetes and OpenShift [maintainer=@rm3l]"
+      homepage: "https://odo.dev"
+      topics: [asdf-plugin, asdf, application-development, developer-tools, kubernetes, odo, openshift, podman]
+  - name: asdf-opam
+    spec:
+      description: "opam plugin for the asdf version manager [maintainer=LOOKING FOR A MAINTAINER! SUBMIT A PULL REQUEST TO THE INFRASTRUCTURE REPOSITORY!]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-pdm
+    spec:
+      description: "PDM plugin for the asdf version manager [maintainer=@1oglop1]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-peco
+    spec:
+      description: "peco plugin for the asdf version manager [maintainer=LOOKING FOR A MAINTAINER! SUBMIT A PULL REQUEST TO THE INFRASTRUCTURE REPOSITORY!]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-php
+    spec:
+      description: "PHP plugin for the asdf version manager [maintainer=@Rusydy]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-please
+    spec:
+      description: "Please plugin for the asdf version manager [maintainer=LOOKING FOR A MAINTAINER! SUBMIT A PULL REQUEST TO THE INFRASTRUCTURE REPOSITORY!]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-poetry
+    spec:
+      description: "Poetry plugin for the asdf version manager [maintainer=@crflynn]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-plugin-manager
+    spec:
+      description: "A plugin manager for the asdf version manager [maintainer=@aabouzaid]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf, security]
+  - name: asdf-promtool
+    spec:
+      description: "promtool plugin for the asdf version manager [maintainer=@czchen]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-pomerium-cli
+    spec:
+      description: "pomerium-cli plugin for the asdf version manager [maintainer=@haggishunk]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-python
+    spec:
+      description: "Python plugin for the asdf version manager [maintainer=@danhper]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-quarkus
+    spec:
+      description: "Quarkus plugin for the asdf version manager [maintainer=@marcwrobel]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-quarto
+    spec:
+      description: "Quarto plugin for the asdf version manager [maintainer=@mlysy]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-r
+    spec:
+      description: "R plugin for the asdf version manager [maintainer=@taiar]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-racket
+    spec:
+      description: "Racket plugin for the asdf version manager [maintainer=@nandalopes]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-regal
+    spec:
+      description: "regal plugin for the asdf version manager [maintainer=@czchen]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-rlwrap
+    spec:
+      description: "rlwrap plugin for the asdf version manager [maintainer=LOOKING FOR A MAINTAINER! SUBMIT A PULL REQUEST TO THE INFRASTRUCTURE REPOSITORY!]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-rust
+    spec:
+      description: "Rust plugin for the asdf version manager [maintainer=LOOKING FOR A MAINTAINER! SUBMIT A PULL REQUEST TO THE INFRASTRUCTURE REPOSITORY!]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-scala
+    spec:
+      description: "Scala plugin for the asdf version manager [maintainer=@mtatheonly]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-scala-cli
+    spec:
+      description: "Scala CLI plugin for the asdf version manager [maintainer=@rlemaitre]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-sml
+    spec:
+      description: "Standard ML plugin for the asdf version manager [maintainer=@nverno]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-stratus-red-team
+    spec:
+      description: "stratus-red-team plugin for asdf version manager [maintainer=@christophetd, @vthiery]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-svu
+    spec:
+      description: "SVU plugin for the asdf version manager [maintainer=@ghostsquad, @caarlos0]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-swifthooks
+    spec:
+      description: "SwiftHooks for the asdf version manager [maintainer=@lordcodes]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-temporal
+    spec:
+      description: "Temporal CLI plugin for the asdf version manager [maintainer=@joshkaplinsky, @hariscodes]"
+      homepage: "https://github.com/temporalio/cli"
+      topics: [asdf-plugin, asdf, temporal, temporal-cli]
+  - name: asdf-tomcat
+    spec:
+      description: "Apache Tomcat for the asdf version manager [maintainer=@mbutov]"
+      homepage: "https://github.com/asdf-community/asdf-tomcat"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-tridentctl
+    spec:
+      description: "tridentctl plugin for the asdf version manager [maintainer=@superbrothers]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-tuist
+    spec:
+      description: "Tuist CLI plugin for the asdf version manager [maintainer=@fortmarek, @pepicrft]"
+      homepage: "https://github.com/tuist/tuist"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-tuist-cloud
+    spec:
+      description: "Tuist Cloud CLI plugin for the asdf version manager [maintainer=@fortmarek, @pepicrft]"
+      homepage: "https://github.com/tuist/tuist"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-ubuntu
+    spec:
+      description: "Ubuntu docker images for asdf tools [maintainer=LOOKING FOR A MAINTAINER! SUBMIT A PULL REQUEST TO THE INFRASTRUCTURE REPOSITORY!]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-uv
+    spec:
+      description: "uv plugin for the asdf version manager [maintainer=@b1-luettje]"
+      homepage: "https://github.com/astral-sh/uv"
+      topics: [asdf-plugin, asdf]
+  - name: asdf-zig
+    spec:
+      description: "Zig plugin for the asdf version manager [maintainer=@jiacai2050]"
+      homepage: "https://github.com/asdf-vm/asdf"
+      topics: [asdf-plugin, asdf]

@@ -1,0 +1,43 @@
+name: Drift
+
+on:
+  schedule:
+    - cron: "0 9 * * 1"
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: ${{ github.workflow }}
+  cancel-in-progress: false
+  queue: max
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  drift:
+    name: Drift
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    permissions:
+      contents: read
+      issues: write # open an issue when the plan finds drift
+    env:
+      GH_TOKEN: ${{ secrets.GH_INFRA_TOKEN }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - run: gh extension install babarot/gh-infra
+
+      - id: plan
+        run: gh infra plan ./github/ --detailed-exitcode -o markdown > plan.md || echo "code=$?" >> "$GITHUB_OUTPUT"
+
+      - if: ${{ steps.plan.outputs.code == '2' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh issue create --title "Drift detected by gh-infra" --body-file plan.md
+
+      - if: ${{ steps.plan.outputs.code != '' && steps.plan.outputs.code != '2' }}
+        run: exit 1

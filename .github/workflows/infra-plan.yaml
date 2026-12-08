@@ -1,0 +1,52 @@
+name: Plan
+
+on:
+  pull_request:
+
+permissions: {}
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+defaults:
+  run:
+    shell: bash
+
+jobs:
+  plan:
+    if: ${{ github.event.pull_request.head.repo.full_name == github.repository }}
+    name: Plan
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    permissions:
+      contents: read
+      pull-requests: write # comment on the pull request with the plan
+    env:
+      GH_TOKEN: ${{ secrets.GH_INFRA_TOKEN }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          fetch-depth: 0
+
+      - run: gh extension install babarot/gh-infra
+
+      - id: plan
+        env:
+          BASE_REF: ${{ github.base_ref }}
+        run: |
+          gh infra plan ./github/ \
+            --changed-since "origin/${BASE_REF}" \
+            --detailed-exitcode -o markdown > plan.md || echo "code=$?" >> "$GITHUB_OUTPUT"
+
+      - if: ${{ !cancelled() }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR_NUMBER: ${{ github.event.pull_request.number }}
+        run: |
+          [ -s plan.md ] || exit 0
+          gh pr comment "$PR_NUMBER" \
+            --body-file plan.md --edit-last --create-if-none
+
+      - if: ${{ steps.plan.outputs.code != '' && steps.plan.outputs.code != '2' }}
+        run: exit 1
