@@ -447,6 +447,13 @@ locals {
       ]
     }
 
+    asdf-pdftk = {
+      description = "The people with push access to the asdf-pdftk repository"
+      maintainers = [
+        "lakshanwd"
+      ]
+    }
+
     asdf-pdm = {
       description = "The people with push access to the asdf-pdm repository"
       maintainers = [
