@@ -26,6 +26,13 @@ locals {
       ]
     }
 
+    asdf-ansible = {
+      description = "The people with push access to the asdf-ansible repository"
+      maintainers = [
+        "lakshanwd"
+      ]
+    }
+
     asdf-aocc = {
       description = "The people with push access to the asdf-aocc repository"
       maintainers = []
@@ -195,6 +202,13 @@ locals {
         "ken-ty",
         "oae",
         "ugurcoskn",
+      ]
+    }
+
+    asdf-flyway = {
+      description = "The people with push access to the asdf-flyway repository"
+      maintainers = [
+        "lakshanwd"
       ]
     }
 
@@ -444,6 +458,13 @@ locals {
       description = "The people with push access to the asdf-pandoc-crossref repository"
       maintainers = [
         "sys9kdr",
+      ]
+    }
+
+    asdf-pdftk = {
+      description = "The people with push access to the asdf-pdftk repository"
+      maintainers = [
+        "lakshanwd"
       ]
     }
 
