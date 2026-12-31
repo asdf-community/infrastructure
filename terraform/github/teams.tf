@@ -198,6 +198,13 @@ locals {
       ]
     }
 
+    asdf-flyway = {
+      description = "The people with push access to the asdf-flyway repository"
+      maintainers = [
+        "lakshanwd"
+      ]
+    }
+
     asdf-fstar = {
       description = "The people with push access to the asdf-fstar repository"
       maintainers = []
