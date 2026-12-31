@@ -26,6 +26,13 @@ locals {
       ]
     }
 
+    asdf-ansible = {
+      description = "The people with push access to the asdf-ansible repository"
+      maintainers = [
+        "lakshanwd"
+      ]
+    }
+
     asdf-aocc = {
       description = "The people with push access to the asdf-aocc repository"
       maintainers = []
